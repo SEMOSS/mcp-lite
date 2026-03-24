@@ -70,4 +70,4 @@ Replace:
 - `<access_key>` and `<secret_key>` with your credentials
 - `<mcp_id>` with the remote MCP endpoint ID
 
-After updating `C:\Users\pkapaleeswaran\.codex\config.toml`, restart Codex so it reloads the MCP config.
+After updating `path\to\.codex\config.toml`, restart Codex so it reloads the MCP config.
